@@ -1,0 +1,26 @@
+name: habit_pet
+description: "Build good habits and grow a virtual pet that thrives when you do."
+publish_to: 'none'
+
+# Bump the build number (+N) for every full release you install as an APK.
+# Shorebird patches (in-app updates) keep the same version.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.13.0
+  provider: ^6.1.2
+  shared_preferences: ^2.3.3
+  shorebird_code_push: ^2.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
